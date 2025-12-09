@@ -1,0 +1,11 @@
+  Determining projects to restore...
+  Todos os projetos estão atualizados para restauração.
+C:\Program Files\dotnet\sdk\10.0.100-rc.1.25451.107\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.RuntimeIdentifierInference.targets(345,5): message NETSDK1057: Você está usando uma versão de visualização do .NET. Veja: https://aka.ms/dotnet-support-policy [c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\ServidorScreenPanel\ServidorScreenPanel.csproj]
+  Hook -> c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Hook\bin\Debug\net8.0-windows\Hook.dll
+  ServidorScreenPanel -> c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\ServidorScreenPanel\bin\Release\net8.0-windows\win-x64\ServidorScreenPanel.dll
+
+Compilação com êxito.
+    0 Aviso(s)
+    0 Erro(s)
+
+Tempo Decorrido 00:00:01.18

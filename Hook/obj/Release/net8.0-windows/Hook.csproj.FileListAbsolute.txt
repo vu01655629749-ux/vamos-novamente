@@ -1,0 +1,11 @@
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Hook\bin\Release\net8.0-windows\Hook.deps.json
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Hook\bin\Release\net8.0-windows\Hook.dll
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Hook\bin\Release\net8.0-windows\Hook.pdb
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Hook\obj\Release\net8.0-windows\Hook.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Hook\obj\Release\net8.0-windows\Hook.AssemblyInfoInputs.cache
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Hook\obj\Release\net8.0-windows\Hook.AssemblyInfo.cs
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Hook\obj\Release\net8.0-windows\Hook.csproj.CoreCompileInputs.cache
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Hook\obj\Release\net8.0-windows\Hook.dll
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Hook\obj\Release\net8.0-windows\refint\Hook.dll
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Hook\obj\Release\net8.0-windows\Hook.pdb
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Hook\obj\Release\net8.0-windows\ref\Hook.dll

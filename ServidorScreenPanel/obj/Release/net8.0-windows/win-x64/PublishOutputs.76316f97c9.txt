@@ -1,0 +1,11 @@
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Publicado\Servidor\ServidorScreenPanel.pdb
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Publicado\Servidor\icones bancos\alert.mp3
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Publicado\Servidor\icones bancos\alerta.wav
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Publicado\Servidor\D3DCompiler_47_cor3.dll
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Publicado\Servidor\PenImc_cor3.dll
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Publicado\Servidor\PresentationNative_cor3.dll
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Publicado\Servidor\vcruntime140_cor3.dll
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Publicado\Servidor\wpfgfx_cor3.dll
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Publicado\Servidor\aspnetcorev2_inprocess.dll
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Publicado\Servidor\Hook.pdb
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Publicado\Servidor\ServidorScreenPanel.exe
