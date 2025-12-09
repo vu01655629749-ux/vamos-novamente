@@ -1,0 +1,8 @@
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Publicado\Cliente\ClienteScreen.pdb
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Publicado\Cliente\D3DCompiler_47_cor3.dll
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Publicado\Cliente\PenImc_cor3.dll
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Publicado\Cliente\PresentationNative_cor3.dll
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Publicado\Cliente\vcruntime140_cor3.dll
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Publicado\Cliente\wpfgfx_cor3.dll
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Publicado\Cliente\Hook.pdb
+c:\Users\Sousa Filho JR\OneDrive\Desktop\tentando a kl nova\ta e doido\Publicado\Cliente\ClienteScreen.exe
